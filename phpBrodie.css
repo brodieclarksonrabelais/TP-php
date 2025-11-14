@@ -1,0 +1,13 @@
+h2 {
+    color: red;
+}
+
+table{
+    border-radius: 5% ;
+}
+
+tr {
+    border-color: blue;
+    background-color: aquamarine;
+    color: black;
+}
